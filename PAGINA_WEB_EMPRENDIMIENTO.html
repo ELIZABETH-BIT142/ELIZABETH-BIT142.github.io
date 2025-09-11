@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Belleza Digital F.E.M</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #fdf6fb;
+      color: #333;
+    }
+/* Encabezado con logo y video */
+.contenedor-logo-video {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centrado horizontal */
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 30px;
+  background-color: #6bd1cc73;
+}
+
+.logo {
+  width: 200px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.3);
+}
+
+.video-presentacion {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  .contenedor-logo-video {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .logo, .video-presentacion {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+   
+    h1 {
+      font-family: 'Brush Script MT', cursive;
+      color: #d16ba5;
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    p.subtitulo {
+      font-size: 1.2em;
+      margin-top: 5px;
+      color: #555;
+    }
+
+    h2 {
+      color: #3c91a0;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #d5f1f3;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+    }
+
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 16px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+<!-- Encabezado con logo y video -->
+<div class="contenedor-logo-video">
+  <img src="Downloads/mi_logo.jpg" alt="Logo Belleza Digital F.E.M" class="logo">
+  
+  <video class="video-presentacion" autoplay muted loop>
+    <source src="Downloads/Diseño sin título.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+
+  <!-- Título y subtítulo -->
+  <section style="text-align: center; padding: 20px;">
+    <h1>Belleza Digital F.E.M</h1>
+    <p class="subtitulo">Tu rutina de belleza, personalizada y digital</p>
+  </section>
+
+  <!-- Catálogos PDF -->
+  <section style="text-align: center; padding: 30px; background-color: #f0feff;">
+    <h2>Catálogos Digitales</h2>
+    <p>Explorá los productos disponibles en cada marca:</p>
+
+    <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 20px;">
+      <a href="Downloads/Ciclo_13_NATURA.pdf" target="_blank">
+        <img src="natura_portada.jpg" alt="Catálogo Natura" style="width: 180px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+        <p style="margin-top: 8px;">Ver Natura</p>
+      </a>
+
+      <a href="Downloads/Ciclo13_CosméticaAVON.pdf" target="_blank">
+        <img src="avon_portada.jpg" alt="Catálogo Avon" style="width: 180px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+        <p style="margin-top: 8px;">Ver Avon</p>
+      </a>
+      <a href="Downloads/Ciclo_13_CASA&ESTILO_AVON.pdf" target="_blank">
+        <img src="avon_portada.jpg" alt="CASA Y ESTILO" style="width: 180px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+        <p style="margin-top: 8px;">Ver Avon</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Ofertas destacadas -->
+  <section style="padding: 30px; background-color: #fff9f0;">
+    <h2 style="text-align: center;">Ofertas Especiales</h2>
+    <p style="text-align: center;">Promociones vigentes en Belleza Digital F.E.M</p>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 20px;">
+      <!-- Oferta 1 -->
+      <div style="background-color: #ffe3f0; border-radius: 12px; padding: 20px; width: 280px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="combo_natura.jpg" alt="Combo Natura" style="width: 100%; border-radius: 10px;">
+        <h3 style="margin-top: 10px;">Combo Natura</h3>
+        <p>Crema + Perfume + Jabón</p>
+        <p><strong>$4.500</strong> (antes $5.800)</p>
+      </div>
+
+      <!-- Oferta 2 -->
+      <div style="background-color: #e8d5f3; border-radius: 12px; padding: 20px; width: 280px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="combo_avon.jpg" alt="Combo Avon" style="width: 100%; border-radius: 10px;">
+        <h3 style="margin-top: 10px;">Kit Belleza Avon</h3>
+        <p>Labial + Máscara + Esmalte</p>
+        <p><strong>$3.200</strong> (antes $4.000)</p>
+      </div>
+
+      <!-- Oferta 3 -->
+      <div style="background-color: #d1f7e8; border-radius: 12px; padding: 20px; width: 280px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <img src="combo_mixto.jpg" alt="Combo Mixto" style="width: 100%; border-radius: 10px;">
+        <h3 style="margin-top: 10px;">Combo Mixto FEM</h3>
+        <p>Productos seleccionados de ambas marcas</p>
+        <p><strong>$5.900</strong> + envío gratis</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pago y entrega -->
+  <section style="padding: 30px; background-color: #f0f8ff;">
+    <h2 style="text-align: center;">Formas de Pago y Entrega</h2>
+    <ul style="max-width: 600px; margin: auto; font-size: 1.1em; line-height: 1.6;">
+      <li><strong>Transferencia bancaria</strong> (CUIL/CVU disponible al confirmar pedido)</li>
+      <li><strong>Mercado Pago</strong> (con QR o link de pago)</li>
+      <li><strong>Efectivo</strong> (solo para entregas en San Miguel de Tucumán o zonas cercanas)</li>
+      <li><strong>Entrega personalizada</strong> en puntos acordados </li>
+    </ul>
+  </section>
+
+
+ <section id="contacto" style="padding: 30px;background-color: #d16ba5;">
+  <h2>📞 Contacto</h2>
+  <form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu email" required>
+    <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+    <button type="submit">Enviar consulta</button>
+  </form>
+</section>
+
+
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/5493815269020?text=Hola%20Elizabeth,%20quiero%20consultar%20por%20productos%20de%20Belleza%20Digital%20FEM"
+     target="_blank" class="whatsapp-btn">
+    💬 Consultar por WhatsApp
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Belleza Digital F.E.M | Diseñado con 💜 en Tucumán
+  </footer>
+
+</body>
+</html>
